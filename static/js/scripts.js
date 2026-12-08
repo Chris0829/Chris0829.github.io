@@ -139,6 +139,131 @@ function bindResponsiveNavbar() {
     });
 }
 
+let currentRailSections = [];
+let railScrollInitialized = false;
+
+const sectionRailCaptions = {
+    en: 'On this page',
+    zh: '本页导航',
+};
+
+function buildSectionRail(sections) {
+    const list = document.getElementById('section-rail-list');
+    const caption = document.getElementById('section-rail-caption');
+    if (!list) {
+        return;
+    }
+
+    if (caption) {
+        caption.textContent = currentLang === 'zh' ? sectionRailCaptions.zh : sectionRailCaptions.en;
+    }
+
+    list.replaceChildren();
+
+    sections.forEach((section) => {
+        const item = document.createElement('li');
+        item.className = 'section-rail-item';
+        item.dataset.section = section.id;
+
+        const link = document.createElement('a');
+        link.className = 'section-rail-link';
+        link.href = section.href;
+
+        const dot = document.createElement('span');
+        dot.className = 'section-rail-dot';
+
+        const labels = document.createElement('span');
+        labels.className = 'section-rail-labels';
+
+        const main = document.createElement('span');
+        main.className = 'section-rail-main';
+        main.textContent = decodeText(section.nav || section.id);
+
+        const sub = document.createElement('span');
+        sub.className = 'section-rail-sub';
+        sub.textContent = decodeText(section.title || '');
+
+        labels.appendChild(main);
+        labels.appendChild(sub);
+        link.appendChild(dot);
+        link.appendChild(labels);
+        item.appendChild(link);
+        list.appendChild(item);
+    });
+
+    currentRailSections = sections;
+
+    if (!railScrollInitialized) {
+        initSectionRailScroll();
+        railScrollInitialized = true;
+    }
+
+    updateSectionRail();
+}
+
+function initSectionRailScroll() {
+    let ticking = false;
+
+    const schedule = () => {
+        if (ticking) {
+            return;
+        }
+        ticking = true;
+        window.requestAnimationFrame(() => {
+            ticking = false;
+            updateSectionRail();
+        });
+    };
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+}
+
+function updateSectionRail() {
+    const rail = document.getElementById('section-rail');
+    if (!rail || currentRailSections.length === 0) {
+        return;
+    }
+
+    const mainNav = document.getElementById('mainNav');
+    const ids = currentRailSections.map((section) => section.id);
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+
+    // Reveal the rail only once the hero has been scrolled past.
+    rail.classList.toggle('is-visible', scrollTop > 360);
+    if (mainNav) {
+        mainNav.classList.toggle('is-scrolled', scrollTop > 10);
+    }
+
+    // Active section = the last section whose top has passed the probe line.
+    const probe = 120;
+    let activeId = ids[0];
+
+    if (scrollTop >= maxScroll - 2) {
+        activeId = ids[ids.length - 1];
+    } else {
+        for (const id of ids) {
+            const element = document.getElementById(id);
+            if (!element) {
+                continue;
+            }
+            if (element.getBoundingClientRect().top <= probe) {
+                activeId = id;
+            } else {
+                break;
+            }
+        }
+    }
+
+    const activeIndex = ids.indexOf(activeId);
+    document.querySelectorAll('.section-rail-item').forEach((item) => {
+        const index = ids.indexOf(item.dataset.section);
+        item.classList.toggle('is-active', index === activeIndex);
+        item.classList.toggle('is-adjacent', index === activeIndex - 1 || index === activeIndex + 1);
+    });
+}
+
 function renderSections(sections) {
     const sectionsContainer = document.getElementById('sections');
     if (!sectionsContainer) {
@@ -397,6 +522,7 @@ function renderPage() {
 
             renderNavigation(getNavigationItems(yml));
             renderSections(sections);
+            buildSectionRail(sections);
 
             if (!slideshowInitialized) {
                 initBackgroundSlideshow(yml);
@@ -408,7 +534,8 @@ function renderPage() {
 
             return Promise.all(getConfiguredSections(yml).map(loadMarkdownSection));
         })
-        .then(() => typesetMath());
+        .then(() => typesetMath())
+        .then(() => updateSectionRail());
 }
 
 window.addEventListener('DOMContentLoaded', event => {
