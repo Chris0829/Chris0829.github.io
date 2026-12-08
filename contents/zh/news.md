@@ -1,6 +1,6 @@
 - **[2025.12]** 论文 *《IGDMRec: Behavior Conditioned Item Graph Diffusion for Multimodal Recommendation》* 被 IEEE Transactions on Multimedia（TMM）**录用**。
 - **[2025.10]** 中国发明专利 *《基于多模态语义和行为关系扩散融合的推荐方法及装置》*（专利号 ZL202411862641.8）**授权**。
-- **[2025.01]** 综述 *《Deep Learning for Time Series Forecasting: A Survey》* 发表于 *International Journal of Machine Learning and Cybernetics*（IJMLC），截至目前在 Google Scholar 上被引用 **428 次**。
+- **[2025.01]** 综述 *《Deep Learning for Time Series Forecasting: A Survey》* 发表于 *International Journal of Machine Learning and Cybernetics*（IJMLC），截至目前在 Google Scholar 上被引用 **467 次**。
 - **[2024.12]** 获 **2024 年度硕士特等学业奖学金**。
 - **[2023.10]** 论文 *《An Edge-Cloud Collaborative Aquaculture Monitoring System for Fish Behavior Detection》* 被 IEEE International Conference on Systems, Man, and Cybernetics（SMC 2023，CCF-C）**录用**。
 - **[2023.09]** 获 **2023 学年本科校级一等奖学金**。

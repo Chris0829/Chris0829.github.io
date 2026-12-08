@@ -2,7 +2,7 @@
 
 ### Accepted / Published
 
-- **Deep Learning for Time Series Forecasting: A Survey** — Xiangjie Kong, **Zhenghao Chen**, Weiyao Liu, et al. — *International Journal of Machine Learning and Cybernetics (IJMLC)*, 2025. **428 citations** on Google Scholar.
+- **Deep Learning for Time Series Forecasting: A Survey** — Xiangjie Kong, **Zhenghao Chen**, Weiyao Liu, et al. — *International Journal of Machine Learning and Cybernetics (IJMLC)*, 2025. **467 citations** on Google Scholar.
 - **IGDMRec: Behavior Conditioned Item Graph Diffusion for Multimodal Recommendation** — second student author — *IEEE Transactions on Multimedia (TMM)*, accepted Dec 2025.
 - **An Edge-Cloud Collaborative Aquaculture Monitoring System for Fish Behavior Detection** — Di Cao, **Zhenghao Chen**, et al. — *IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, 2023. (CCF-C)
 
@@ -10,7 +10,7 @@
 
 - **MMCSA: Hierarchical Self-supervised Learning on Co-Semantics for Multimodal Recommendation** — first student author — *IEEE Transactions on Multimedia (TMM)*.
 - **Beyond Expected Coverage: Lower-Tail Risk Management in Fair Influence Maximization** — first student author — *Information Sciences*.
-- **CS-SHP: Collaborative Structure-Aware Semantic History Profiling for MLLM-Enhanced Recommendation** — first student author — *WSDM 2027*.
+- **CS-SHP: Collaborative Structure-Aware Semantic History Profiling for MLLM-Enhanced Recommendation** — first student author — *IEEE TKDE*.
 - **MapPerturb: Dimension and Direction in Compact GNN Adaptation** — sole author — *ICLR 2027*.
 - **The Structural Roots of Thermal Inequity: Linking Street Network Thermal Resilience to Socioeconomic Vulnerability** — first student author — *WWW 2026* (short paper), rejected (topic deemed insufficiently relevant to the venue); research ongoing.
 

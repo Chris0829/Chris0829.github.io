@@ -1,5 +1,6 @@
 ## Scholarships
 
+- **2026 Master's Academic Scholarship** — Xidian University.
 - **2024 Master's Academic Scholarship, Special Grade** — Xidian University.
 - **2023 University First-class Scholarship** — Zhejiang University of Technology (undergraduate).
 

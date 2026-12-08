@@ -28,7 +28,7 @@
 </details>
 
 ### CS-SHP: Collaborative Structure-Aware Semantic History Profiling for MLLM-Enhanced Recommendation
-**First student author** · WSDM 2027 (under review) · May 2026 – Aug 2026
+**First student author** · IEEE TKDE (under review) · May 2026 – Aug 2026
 
 > **Core idea:** frozen MLLM semantics and collaborative ranking capture complementary signals, so routing them through separate scoring paths reconciles global semantics with learned interaction structure.
 
@@ -129,7 +129,7 @@
 <summary><b>Details</b></summary>
 
 - Summarized general paradigms of deep time-series forecasting across model architectures, feature-extraction methodology, datasets, and open challenges.
-- The survey has attracted **428 citations on Google Scholar**.
+- The survey has attracted **467 citations on Google Scholar**.
 
 </details>
 

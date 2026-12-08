@@ -4,7 +4,7 @@
 
 ## Volunteering
 
-- **164.5 hours** of registered volunteer service (university Two-Star Volunteer).
+- **164.5 hours** of registered volunteer service during undergraduate studies (university Two-Star Volunteer).
 - **2025 Hangzhou Xianghu Lake Marathon** — volunteer.
 - **2019 Summer Teaching Support** — summer assistant teacher for children in a mountain village.
 

@@ -7,7 +7,7 @@
 
 I am currently a Master's student in Information and Communication Engineering at the **Hangzhou Institute of Technology, Xidian University**. My research interests are **graph neural networks**, **spatiotemporal data mining**, and **multimodal recommender systems**. In my research, I mine the graph-structure information in user–item recommendation scenarios to improve recommendation accuracy and model efficiency. In addition, I maintain a strong research passion for **urban structure & climate resilience**, quantifying how street-network topology embeds urban thermal inequity. I aspire to apply graph-structure information theory and methods to this field and dedicate myself to addressing future global climate change and disaster response.
 
-My survey *"Deep Learning for Time Series Forecasting: A Survey"* (IJMLC 2025) has been cited **428 times** on Google Scholar and serves as a reference for newcomers to the field.
+My survey *"Deep Learning for Time Series Forecasting: A Survey"* (IJMLC 2025) has been cited **467 times** on Google Scholar and serves as a reference for newcomers to the field.
 
 #### Contact
 
@@ -19,7 +19,7 @@ My survey *"Deep Learning for Time Series Forecasting: A Survey"* (IJMLC 2025) h
 
 - **M.Eng.** in Information and Communication Engineering, The Hangzhou Institute of Technology, Xidian University, 2024 – 2027.
 - **B.Eng.** in Internet of Things Engineering (1st class degree), Zhejiang University of Technology, 2020 – 2024. *(Minor in Geographic Information Science; ranked **1st out of 31** in both GPA and comprehensive evaluation.)*
-- 2020 Gaokao (National College Entrance Examination): ranked **10,811th in Zhejiang Province** (Geography: **100/100**), qualifying for admission to a 985-project university.
+- 2020 Gaokao (National College Entrance Examination): ranked **10,811th out of 326,000** in Zhejiang Province (Geography: **100/100**), qualifying for admission to a 985-project university.
 
 #### Research Interests
 
