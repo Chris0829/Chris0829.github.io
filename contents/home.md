@@ -18,7 +18,8 @@ My survey *"Deep Learning for Time Series Forecasting: A Survey"* (IJMLC 2025) h
 #### Education
 
 - **M.Eng.** in Information and Communication Engineering, The Hangzhou Institute of Technology, Xidian University, 2024 – 2027.
-- **B.Eng.** in Internet of Things Engineering (1st class degree), Zhejiang University of Technology, 2020 – 2024. *(Minor in Geographic Information Science; ranked **1st out of 31** in both GPA and comprehensive evaluation.)*
+- **B.Eng.** in Internet of Things Engineering (1st class degree), College of Computer Science and Technology, Zhejiang University of Technology, 2020 – 2024. *(Ranked **1st out of 31** in both GPA and comprehensive evaluation.)*
+- **Minor** in Geographic Information Science, College of Geographic Information (GPA **4.0/5.0**).
 - 2020 Gaokao (National College Entrance Examination): ranked **10,811th out of 326,000** in Zhejiang Province (Geography: **100/100**), qualifying for admission to a 985-project university.
 
 #### Research Interests
